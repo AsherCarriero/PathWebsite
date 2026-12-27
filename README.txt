@@ -16,8 +16,15 @@ students/index.html   For Students
 The work, people, culture and join folders only forward old links.
 
 The header and footer are repeated in all five pages, so change them in each.
-The findings slider on Home counts its slides itself. To add a finding, copy
-one <li>...</li> line inside the slider list.
+The findings slider on Home and the photo slider on For Students count their
+own slides. To add one, copy one <li>...</li> line inside the slider list.
+Charts on the Projects page repeat numbers from the text above them. If a
+number changes, change both the text and the chart. The small drawings on Home
+and For Clients are plain SVG inside each page.
+Motion (page transitions, menu pill, menu panel, buttons, photo fade-in) is at
+the end of styles.css and in site.js. It switches off for visitors whose device
+is set to reduce motion, and browsers without page transitions just load pages
+normally.
 Client names on Home and For Clients link to their project. A new client needs
 a matching id="case-..." in projects/index.html.
 
