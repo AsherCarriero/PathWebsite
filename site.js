@@ -54,25 +54,6 @@ new ResizeObserver(() => movePill(rest, false)).observe(nav);
 addEventListener('pageshow', event => { if (event.persisted) { rest = here; movePill(rest, false); } });
 movePill(rest, false);
 
-// Magnetic buttons: lean toward a nearby mouse pointer
-if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
-  const magnets = document.querySelectorAll('.button, .book');
-  const reach = 22, pull = 0.22, limit = 7;
-  const clamp = n => Math.max(-limit, Math.min(limit, n));
-  document.addEventListener('pointermove', event => {
-    if (event.pointerType !== 'mouse' || calm.matches) return;
-    magnets.forEach(button => {
-      const r = button.getBoundingClientRect();
-      const [tx, ty = 0] = (getComputedStyle(button).translate.match(/-?[\d.]+/g) || [0]).map(Number);
-      const x = event.clientX - (r.left - tx + r.width / 2);
-      const y = event.clientY - (r.top - ty + r.height / 2);
-      const near = Math.abs(x) < r.width / 2 + reach && Math.abs(y) < r.height / 2 + reach;
-      button.style.translate = near ? `${clamp(x * pull)}px ${clamp(y * pull)}px` : '';
-    });
-  }, { passive: true });
-  document.documentElement.addEventListener('pointerleave', () => magnets.forEach(button => { button.style.translate = ''; }));
-}
-
 // Photo placeholders: hold each photo's space, then fade the photo in once it has loaded
 document.querySelectorAll('main img').forEach(img => {
   if (img.complete) return;

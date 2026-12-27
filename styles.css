@@ -279,7 +279,7 @@ dt{font-size:16px;color:var(--muted)}
   ::view-transition-new(root){animation:page-in .5s .12s cubic-bezier(.2,.7,.2,1) both}
   .page-fade main{animation:page-in .5s cubic-bezier(.2,.7,.2,1)}
   ::view-transition-group(nav-pill){animation-duration:.5s;animation-timing-function:cubic-bezier(.3,1.2,.4,1)}
-  .button,.site-header .book{transition:translate .25s cubic-bezier(.2,.7,.2,1),background-color .15s,color .15s,border-color .15s}
+  .button,.site-header .book{transition:background-color .15s,color .15s,border-color .15s}
   .pill{transition:opacity .2s}
   .pill.glide{transition:transform .34s cubic-bezier(.3,1.2,.4,1),width .34s cubic-bezier(.3,1.2,.4,1),height .34s,opacity .2s}
   .skeleton{animation:pulse 1.4s ease-in-out infinite alternate}.skeleton.ready{animation:none}
