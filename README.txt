@@ -17,7 +17,7 @@ The work, people, culture and join folders only forward old links.
 
 IMPORTANT WHEN UPDATING
 Browsers keep old copies of files for a while. After changing styles.css or
-site.js, raise the number in "styles.css?v=4" and "site.js?v=4" on all five
+site.js, raise the number in "styles.css?v=5" and "site.js?v=5" on all five
 pages, so visitors get the new file at once. After replacing a photo under the
 same name, do the same where the photo is used, for example "asher.jpg?v=2".
 
