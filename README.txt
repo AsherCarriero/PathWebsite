@@ -39,8 +39,11 @@ both pages. Claremont, Glendora, Claremont Unified School District and
 Rails-to-Trails do not allow use of their logo without permission. Ontario asks
 to be contacted.
 
-Booking calendar: search for "BOOKING" in clients/index.html. It stays hidden
-until a Google Calendar booking page link is added.
+Booking calendar: For Clients shows Asher's Google Calendar booking page. Change
+open hours and meeting length in Google Calendar, not here. To use a different
+booking page, search for "BOOKING" in clients/index.html and replace the address
+in both places. Use the long calendar.google.com/calendar/appointments address:
+the short calendar.app.google link will not show inside the page.
 
 Client feedback: search for "CLIENT FEEDBACK" in index.html and
 clients/index.html to add more.
