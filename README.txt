@@ -15,6 +15,12 @@ clients/index.html    For Clients
 students/index.html   For Students
 The work, people, culture and join folders only forward old links.
 
+IMPORTANT WHEN UPDATING
+Browsers keep old copies of files for a while. After changing styles.css or
+site.js, raise the number in "styles.css?v=2" and "site.js?v=2" on all five
+pages, so visitors get the new file at once. After replacing a photo under the
+same name, do the same where the photo is used, for example "asher.jpg?v=2".
+
 The header and footer are repeated in all five pages, so change them in each.
 The findings slider on Home and the photo slider on For Students count their
 own slides. To add one, copy one <li>...</li> line inside the slider list.

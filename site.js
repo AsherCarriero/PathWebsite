@@ -1,5 +1,7 @@
 document.documentElement.classList.add('js');
 
+// Browsers without built-in page transitions still get the slide in
+if (!('onpagereveal' in window)) document.documentElement.classList.add('page-fade');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 // Mobile menu: a panel that opens out of the Menu button
@@ -100,9 +102,15 @@ document.querySelectorAll('.slider').forEach(slider => {
   const total = slides.children.length;
   const count = slider.querySelector('.count');
   const current = () => Math.round(slides.scrollLeft / slides.clientWidth);
+  let target = null; // where a scroll in progress is heading, so quick clicks add up
+  let settle;
   const go = step => {
-    const i = (current() + step + total) % total;
-    slides.scrollTo({ left: i * slides.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
+    const from = target ?? current();
+    target = (from + step + total) % total;
+    const wraps = Math.abs(target - from) > 1; // last to first, or first to last: jump
+    slides.scrollTo({ left: target * slides.clientWidth, behavior: calm.matches || wraps ? 'auto' : 'smooth' });
+    clearTimeout(settle);
+    settle = setTimeout(() => { target = null; }, 600);
   };
   const showCount = () => {
     const text = `${current() + 1} of ${total}`;
