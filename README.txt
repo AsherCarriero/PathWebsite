@@ -17,7 +17,7 @@ The work, people, culture and join folders only forward old links.
 
 IMPORTANT WHEN UPDATING
 Browsers keep old copies of files for a while. After changing styles.css or
-site.js, raise the number in "styles.css?v=3" and "site.js?v=3" on all five
+site.js, raise the number in "styles.css?v=4" and "site.js?v=4" on all five
 pages, so visitors get the new file at once. After replacing a photo under the
 same name, do the same where the photo is used, for example "asher.jpg?v=2".
 
@@ -34,10 +34,13 @@ normally.
 Client names on Home and For Clients link to their project. A new client needs
 a matching id="case-..." in projects/index.html.
 Client logos are in assets/logos. To add one, get the client's written OK, save
-the logo there, then move the client's <li> from the "client-grid" list to the
-"client-logos" list on both pages and copy the <span class="logo"> from another.
-Claremont, Glendora, Claremont Unified School District and Rails-to-Trails do
-not allow use of their logo without permission. Ontario asks to be contacted.
+the logo there, and copy the <span class="logo"> line from another client on
+both pages. Claremont, Glendora, Claremont Unified School District and
+Rails-to-Trails do not allow use of their logo without permission. Ontario asks
+to be contacted.
+
+Booking calendar: search for "BOOKING" in clients/index.html. It stays hidden
+until a Google Calendar booking page link is added.
 
 Client feedback: search for "CLIENT FEEDBACK" in index.html and
 clients/index.html to add more.
