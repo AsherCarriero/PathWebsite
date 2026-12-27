@@ -275,9 +275,10 @@ dt{font-size:16px;color:var(--muted)}
 @media(prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}
   .site-header{view-transition-name:site-header}
-  ::view-transition-old(root){animation-duration:.2s}
-  ::view-transition-new(root){animation:page-in .38s cubic-bezier(.2,.7,.2,1)}
-  ::view-transition-group(nav-pill){animation-duration:.38s;animation-timing-function:cubic-bezier(.3,1.2,.4,1)}
+  ::view-transition-old(root){animation:page-out .22s ease-in both}
+  ::view-transition-new(root){animation:page-in .5s .12s cubic-bezier(.2,.7,.2,1) both}
+  .page-fade main{animation:page-in .5s cubic-bezier(.2,.7,.2,1)}
+  ::view-transition-group(nav-pill){animation-duration:.5s;animation-timing-function:cubic-bezier(.3,1.2,.4,1)}
   .button,.site-header .book{transition:translate .25s cubic-bezier(.2,.7,.2,1),background-color .15s,color .15s,border-color .15s}
   .pill{transition:opacity .2s}
   .pill.glide{transition:transform .34s cubic-bezier(.3,1.2,.4,1),width .34s cubic-bezier(.3,1.2,.4,1),height .34s,opacity .2s}
@@ -291,5 +292,6 @@ dt{font-size:16px;color:var(--muted)}
   .js .site-header nav{transition:transform .16s ease-in,opacity .16s ease-in,visibility 0s .16s}
   .js .site-header nav.open{transition:transform .26s cubic-bezier(.2,.9,.3,1.15),opacity .16s ease-out,visibility 0s}
 }
-@keyframes page-in{from{opacity:0;transform:translateY(14px)}}
+@keyframes page-in{from{opacity:0;transform:translateY(36px)}}
+@keyframes page-out{to{opacity:0;transform:translateY(-14px)}}
 @keyframes pulse{to{background-color:#d3cbc6}}
