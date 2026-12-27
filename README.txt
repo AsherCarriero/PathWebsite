@@ -33,6 +33,11 @@ is set to reduce motion, and browsers without page transitions just load pages
 normally.
 Client names on Home and For Clients link to their project. A new client needs
 a matching id="case-..." in projects/index.html.
+Client logos are in assets/logos. To add one, get the client's written OK, save
+the logo there, then move the client's <li> from the "client-grid" list to the
+"client-logos" list on both pages and copy the <span class="logo"> from another.
+Claremont, Glendora, Claremont Unified School District and Rails-to-Trails do
+not allow use of their logo without permission. Ontario asks to be contacted.
 
 Client feedback: search for "CLIENT FEEDBACK" in index.html and
 clients/index.html to add more.

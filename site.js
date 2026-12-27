@@ -55,7 +55,7 @@ addEventListener('pageshow', event => { if (event.persisted) { rest = here; move
 movePill(rest, false);
 
 // Photo placeholders: hold each photo's space, then fade the photo in once it has loaded
-document.querySelectorAll('main img').forEach(img => {
+document.querySelectorAll('main img:not(.logo img)').forEach(img => {
   if (img.complete) return;
   const box = document.createElement('span');
   box.className = 'skeleton';
