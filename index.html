@@ -124,18 +124,14 @@ a{color:inherit}
 @media (max-width:34em){
   .masthead__nav{display:none}
   .navtoggle{display:inline-flex}
+  .mobile-nav:not([hidden]){display:block}
 }
 
 .mobile-nav{
+  display:none;
   position:absolute;top:100%;left:0;right:0;z-index:30;
   background:var(--paper);border-bottom:1px solid var(--rule);
   padding:.25rem var(--gut) 1rem;
-}
-
-.mobile-nav[hidden]{display:none}
-
-@media (min-width:34em){
-  .mobile-nav{display:none}
 }
 
 .mobile-nav__list{margin:0;padding:0;list-style:none}
@@ -152,7 +148,7 @@ a{color:inherit}
 
 /* ---------- hero ---------- */
 
-.hero{padding:clamp(3rem,8vw,6rem) 0 clamp(2rem,4vw,3rem)}
+.hero{padding-top:clamp(3rem,8vw,6rem);padding-bottom:clamp(2rem,4vw,3rem)}
 
 .hero__logo{height:clamp(3rem,6vw,4rem);width:auto;display:block;margin-bottom:1.75rem}
 
@@ -247,6 +243,9 @@ a{color:inherit}
 
 .feature:first-of-type{border-top:1px solid var(--rule)}
 
+.feature--pair{display:grid;grid-template-columns:1fr;gap:2.5rem}
+@media (min-width:56em){.feature--pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:3.5rem}}
+
 .feature h3{
   margin:0 0 .75rem;font-family:var(--serif);
   font-size:1.375rem;font-weight:500;letter-spacing:-.015em;line-height:1.2;
@@ -282,7 +281,7 @@ a{color:inherit}
 
 /* ---------- page header ---------- */
 
-.pagehead{padding:clamp(2.5rem,6vw,4rem) 0 clamp(1.5rem,3vw,2.25rem)}
+.pagehead{padding-top:clamp(2.5rem,6vw,4rem);padding-bottom:clamp(1.5rem,3vw,2.25rem)}
 .pagehead .label{color:var(--seal)}
 
 .pagehead h1{
@@ -494,7 +493,7 @@ a{color:inherit}
 
   <div class="section section--leaf">
     <div class="shell">
-      <div class="feature">
+      <div class="feature feature--pair">
         <div>
           <h3>For clients</h3>
           <p>A team of students takes on one defined project for your organization and delivers a finished research product by the end of the semester. No cost, no contract, and about two hours of your staff's time.</p>
