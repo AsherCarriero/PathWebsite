@@ -1,1109 +1,132 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Path Consulting — Claremont McKenna College</title>
-
-<meta name="description" content="Path Consulting is a student-run consulting group at Claremont McKenna College providing research and policy analysis to local governments, public agencies, and nonprofits at no cost.">
-<link rel="canonical" href="https://www.cmcpath.com/">
-<link rel="icon" href="pathLogo.png" type="image/png">
-<link rel="apple-touch-icon" href="pathLogo.png">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Path Consulting">
-<meta property="og:title" content="Path Consulting — Claremont McKenna College">
-<meta property="og:description" content="A student-run consulting group at Claremont McKenna College providing research and policy analysis to local governments, public agencies, and nonprofits.">
-<meta property="og:url" content="https://www.cmcpath.com/">
-<meta property="og:image" content="https://www.cmcpath.com/pathLogo.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Path Consulting | Claremont McKenna College</title>
+<meta name="description" content="Student consultants at Claremont McKenna College providing free policy research for governments, public agencies, and nonprofits.">
+<meta property="og:title" content="Path Consulting | Claremont McKenna College">
+<meta property="og:description" content="Student consultants at Claremont McKenna College providing free policy research for governments, public agencies, and nonprofits.">
+<meta property="og:image" content="https://www.cmcpath.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Path Consulting — Claremont McKenna College">
-<meta name="twitter:description" content="A student-run consulting group at Claremont McKenna College.">
-<meta name="twitter:image" content="https://www.cmcpath.com/pathLogo.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-<script>document.documentElement.className = document.documentElement.className.replace('no-js','');</script>
-
-<style>
-:root{
-  --paper:#fafaf9;
-  --leaf:#f5f5f4;
-  --ink:#1c1917;
-  --ink-soft:#57534e;
-  --rule:#d6d3d1;
-  --rule-soft:#e7e5e4;
-  --seal:#800020;
-  --seal-dark:#5a0016;
-  --seal-light:#a0002a;
-
-  --doc:70rem;
-  --gut:clamp(1.25rem,4vw,3.5rem);
-
-  --mono:"IBM Plex Mono",ui-monospace,monospace;
-  --serif:"Newsreader",Georgia,serif;
-  --sans:"Public Sans",system-ui,sans-serif;
-}
-
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-
-body{
-  margin:0;background:var(--paper);color:var(--ink);
-  font-family:var(--sans);font-size:1rem;line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-}
-
-::selection{background:var(--seal);color:#fff}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--seal);outline-offset:3px}
-
-.shell{max-width:var(--doc);margin:0 auto;padding:0 var(--gut)}
-
-.label{
-  font-family:var(--mono);font-size:.6875rem;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);
-}
-
-/* ---------- masthead ---------- */
-
-.masthead{
-  position:sticky;top:0;z-index:20;background:var(--paper);
-  border-top:4px solid var(--seal);border-bottom:1px solid var(--rule);
-}
-
-.masthead__inner{
-  max-width:var(--doc);margin:0 auto;padding:.75rem var(--gut);
-  display:flex;align-items:center;justify-content:space-between;gap:1rem;
-}
-
-.wordmark{
-  display:flex;align-items:center;gap:.625rem;text-decoration:none;
-  font-family:var(--serif);font-size:1.125rem;font-weight:600;letter-spacing:-.01em;
-}
-
-.wordmark img{height:1.5rem;width:auto;display:block}
-
-.masthead__nav{display:flex;align-items:center;gap:1.5rem}
-
-.masthead__nav a{
-  font-family:var(--mono);font-size:.6875rem;
-  letter-spacing:.14em;text-transform:uppercase;
-  text-decoration:none;color:var(--ink-soft);
-  padding:.25rem 0;border-bottom:1px solid transparent;
-  transition:color .2s,border-color .2s;
-}
-
-.masthead__nav a:hover{color:var(--ink);border-bottom-color:var(--seal)}
-.masthead__nav a[aria-current="page"]{color:var(--seal);border-bottom-color:var(--seal)}
-
-.masthead__nav .navbtn{
-  background:var(--seal);color:var(--paper);
-  padding:.5rem .875rem;border-bottom:0;
-}
-.masthead__nav .navbtn:hover{background:var(--seal-dark);color:var(--paper);border-bottom-color:transparent}
-
-@media (max-width:52em){
-  .masthead__nav{gap:.875rem}
-  .masthead__nav a{font-size:.625rem;letter-spacing:.08em}
-}
-
-.navtoggle{
-  display:none;align-items:center;
-  background:none;border:1px solid var(--rule);
-  padding:.4375rem .75rem;
-  font-family:var(--mono);font-size:.6875rem;
-  letter-spacing:.12em;text-transform:uppercase;color:var(--ink);
-  cursor:pointer;
-}
-
-.navtoggle:hover{border-color:var(--seal);color:var(--seal)}
-
-@media (max-width:34em){
-  .masthead__nav{display:none}
-  .navtoggle{display:inline-flex}
-}
-
-.mobile-nav{
-  position:absolute;top:100%;left:0;right:0;z-index:30;
-  background:var(--paper);border-bottom:1px solid var(--rule);
-  padding:.25rem var(--gut) 1rem;
-}
-
-.mobile-nav[hidden]{display:none}
-
-@media (min-width:34em){
-  .mobile-nav{display:none}
-}
-
-.mobile-nav__list{margin:0;padding:0;list-style:none}
-
-.mobile-nav__list a{
-  display:block;padding:.875rem 0;
-  font-family:var(--serif);font-size:1.25rem;font-weight:500;
-  letter-spacing:-.01em;text-decoration:none;color:var(--ink);
-  border-bottom:1px solid var(--rule-soft);
-}
-
-.mobile-nav__list li:last-child a{border-bottom:0}
-.mobile-nav__list a:hover{color:var(--seal)}
-
-/* ---------- hero ---------- */
-
-.hero{padding:clamp(3rem,8vw,6rem) 0 clamp(2rem,4vw,3rem)}
-
-.hero__logo{height:clamp(3rem,6vw,4rem);width:auto;display:block;margin-bottom:1.75rem}
-
-.hero__eyebrow{
-  font-family:var(--mono);font-size:.75rem;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--seal);
-  margin:0 0 .75rem;
-}
-
-.hero h1{
-  margin:0;font-family:var(--serif);
-  font-size:clamp(2.5rem,7vw,4.5rem);
-  line-height:1.02;letter-spacing:-.03em;font-weight:500;
-}
-
-.hero__sub{
-  margin:1.5rem 0 0;max-width:52ch;
-  font-family:var(--serif);font-size:clamp(1.125rem,2.2vw,1.4375rem);
-  line-height:1.45;
-}
-
-/* ---------- recruiting banner ---------- */
-
-.banner{
-  background:var(--seal);color:var(--paper);
-  padding:clamp(2rem,4vw,2.75rem) 0;
-}
-
-.banner .label{color:#e3b9c2}
-
-.banner h2{
-  margin:.5rem 0 0;font-family:var(--serif);
-  font-size:clamp(1.5rem,3.4vw,2.125rem);
-  line-height:1.15;letter-spacing:-.02em;font-weight:500;
-}
-
-.banner__grid{
-  margin-top:1.5rem;display:grid;grid-template-columns:1fr;gap:1.5rem;
-  align-items:end;
-}
-
-@media (min-width:52em){
-  .banner__grid{grid-template-columns:minmax(0,1fr) auto;gap:3rem}
-}
-
-.banner__facts{margin:0;display:grid;gap:.5rem}
-.banner__facts div{display:flex;gap:.75rem;flex-wrap:wrap}
-.banner__facts dt{font-family:var(--mono);font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase;color:#e3b9c2;min-width:8rem}
-.banner__facts dd{margin:0;font-size:1rem;overflow-wrap:anywhere}
-.banner__facts a{color:inherit;border-bottom:1px solid rgba(250,250,249,.4);text-decoration:none}
-.banner__facts a:hover{border-bottom-color:var(--paper)}
-
-.banner__cta{
-  display:inline-block;background:var(--paper);color:var(--seal);
-  text-decoration:none;font-family:var(--mono);
-  font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
-  padding:.9375rem 1.75rem;white-space:nowrap;
-  transition:background .2s,color .2s;
-}
-.banner__cta:hover{background:var(--ink);color:var(--paper)}
-
-/* ---------- sections ---------- */
-
-.section{padding:clamp(2.75rem,6vw,4.5rem) 0}
-.section--leaf{background:var(--leaf);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.section--tight{padding-top:0}
-
-.section__head{margin-bottom:1.75rem;max-width:60ch}
-.section__head .label{color:var(--seal)}
-
-.section__title{
-  margin:.4rem 0 0;font-family:var(--serif);
-  font-size:clamp(1.5rem,3.2vw,2.125rem);
-  line-height:1.15;letter-spacing:-.015em;font-weight:500;
-}
-
-.section__intro{margin:1rem 0 0;max-width:58ch;color:var(--ink-soft)}
-
-.prose{max-width:58ch}
-.prose p{margin:0 0 1rem}
-.prose p:last-child{margin-bottom:0}
-
-.split{display:grid;grid-template-columns:1fr;gap:2rem}
-@media (min-width:56em){.split{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:3.5rem}}
-
-/* ---------- feature blocks ---------- */
-
-.feature{
-  padding:clamp(1.75rem,3.5vw,2.5rem) 0;
-  border-bottom:1px solid var(--rule-soft);
-}
-
-.feature:first-of-type{border-top:1px solid var(--rule)}
-
-.feature h3{
-  margin:0 0 .75rem;font-family:var(--serif);
-  font-size:1.375rem;font-weight:500;letter-spacing:-.015em;line-height:1.2;
-}
-
-.feature p{margin:0;color:var(--ink-soft);max-width:52ch}
-
-/* ---------- lists ---------- */
-
-.terms{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
-.terms li{border-bottom:1px solid var(--rule-soft);padding:.625rem 0;font-size:.9375rem}
-
-/* ---------- buttons ---------- */
-
-.action{
-  display:inline-block;background:var(--seal);color:var(--paper);
-  text-decoration:none;font-family:var(--mono);
-  font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
-  padding:.875rem 1.5rem;margin-top:1.5rem;transition:background .2s;
-}
-.action:hover{background:var(--seal-dark)}
-
-.action__note{margin:.875rem 0 0;font-size:.875rem;color:var(--ink-soft)}
-
-.morelink{
-  display:inline-block;margin-top:1.75rem;
-  font-family:var(--mono);font-size:.75rem;
-  letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
-  color:var(--seal);border-bottom:1px solid var(--rule);
-  padding-bottom:.15rem;transition:border-color .2s;
-}
-.morelink:hover{border-bottom-color:var(--seal)}
-
-/* ---------- page header ---------- */
-
-.pagehead{padding:clamp(2.5rem,6vw,4rem) 0 clamp(1.5rem,3vw,2.25rem)}
-.pagehead .label{color:var(--seal)}
-
-.pagehead h1{
-  margin:.5rem 0 0;font-family:var(--serif);
-  font-size:clamp(2rem,5vw,3rem);
-  line-height:1.08;letter-spacing:-.025em;font-weight:500;
-}
-
-.pagehead p{
-  margin:1.125rem 0 0;max-width:52ch;
-  font-family:var(--serif);font-size:1.125rem;line-height:1.5;color:var(--ink-soft);
-}
-
-/* ---------- projects ---------- */
-
-.docket{border-top:3px solid var(--seal)}
-
-.docket__cols{
-  display:none;font-family:var(--mono);font-size:.625rem;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);
-  padding:.625rem 0;border-bottom:1px solid var(--rule);
-}
-
-@media (min-width:56em){
-  .docket__cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 1.75rem;gap:1.5rem}
-}
-
-.record{border-bottom:1px solid var(--rule-soft)}
-.record[open]{background:var(--paper)}
-
-.record > summary{
-  list-style:none;cursor:pointer;padding:1.125rem 0;
-  display:grid;grid-template-columns:1fr 1.75rem;gap:.25rem 1.5rem;
-  align-items:start;transition:padding-left .25s ease;
-}
-
-.record > summary::-webkit-details-marker{display:none}
-.record > summary:hover{padding-left:.75rem}
-.record > summary:hover .record__subject,
-.record[open] .record__subject{color:var(--seal)}
-
-@media (min-width:56em){
-  .record > summary{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 1.75rem;align-items:baseline}
-}
-
-.record__subject{
-  font-family:var(--serif);font-size:1.125rem;line-height:1.3;
-  font-weight:500;letter-spacing:-.01em;transition:color .2s;
-}
-
-.record__client{font-size:.9375rem;color:var(--ink-soft);line-height:1.45}
-
-.record__mark{
-  justify-self:end;font-family:var(--mono);font-size:1.125rem;line-height:1;
-  color:var(--seal);grid-row:1;grid-column:2;padding-top:.15rem;
-}
-
-@media (min-width:56em){.record__mark{grid-column:3;padding-top:0}}
-
-.record__mark::before{content:"+"}
-.record[open] .record__mark::before{content:"\2013"}
-
-.record__body{padding:0 0 1.75rem;max-width:64ch}
-.record__body p{margin:0 0 .875rem}
-
-.record__finding{
-  border-left:2px solid var(--seal);padding-left:1rem;margin:0 !important;
-  font-family:var(--serif);font-size:1.0625rem;line-height:1.45;
-}
-
-.pending{margin-top:2.25rem;border-top:3px solid var(--seal);padding-top:1.125rem}
-.pending .label{display:block;color:var(--seal);margin-bottom:.5rem}
-.pending p{margin:0;max-width:54ch;font-family:var(--serif);font-size:1.0625rem;line-height:1.5;color:var(--ink-soft)}
-
-/* ---------- contact ---------- */
-
-.contact{background:var(--ink);color:var(--paper);padding:clamp(3rem,7vw,4.5rem) 0}
-.contact .label{color:#a8a29e}
-
-.contact__title{
-  margin:.5rem 0 0;font-family:var(--serif);
-  font-size:clamp(1.5rem,3.4vw,2.125rem);
-  line-height:1.15;letter-spacing:-.02em;font-weight:400;max-width:24ch;
-}
-
-.contact__grid{margin-top:2rem;display:grid;grid-template-columns:1fr;gap:1.75rem}
-@media (min-width:48em){.contact__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem}}
-
-.contact__grid dt{margin-bottom:.4rem}
-.contact__grid dd{margin:0;font-family:var(--serif);font-size:1.125rem;line-height:1.4;overflow-wrap:anywhere}
-.contact__grid a{text-decoration:none;border-bottom:1px solid #57534e;transition:border-color .2s}
-.contact__grid a:hover{border-bottom-color:var(--paper)}
-.contact :focus-visible{outline-color:var(--paper)}
-
-.contact__cta{
-  display:inline-block;margin-top:2.25rem;
-  background:var(--paper);color:var(--ink);text-decoration:none;
-  font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
-  padding:.9375rem 1.75rem;transition:background .2s,color .2s;
-}
-.contact__cta:hover{background:var(--seal);color:var(--paper)}
-
-/* ---------- colophon ---------- */
-
-.colophon{
-  background:var(--seal-dark);color:#d8b3bc;
-  border-top:1px solid rgba(250,250,249,.15);
-  padding:1.5rem 0;font-family:var(--mono);
-  font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;
-}
-
-.colophon__inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.colophon__mark{display:flex;align-items:center;gap:.625rem;text-decoration:none}
-.colophon__mark img{height:1.25rem;width:auto;display:block;opacity:.65}
-.colophon__links{display:flex;gap:1.25rem}
-.colophon__links a{text-decoration:none;opacity:.8}
-.colophon__links a:hover{opacity:1;color:var(--paper)}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition-duration:.01ms !important}
-  .record > summary:hover{padding-left:0}
-}
-
-/* ---------- collapsible rows ---------- */
-
-.drops{border-top:3px solid var(--seal)}
-
-.drop{border-bottom:1px solid var(--rule-soft)}
-.drop[open]{background:var(--paper)}
-.section--leaf .drop[open]{background:var(--leaf)}
-
-.drop > summary{
-  list-style:none;cursor:pointer;
-  padding:1rem 0;
-  display:grid;grid-template-columns:1fr 1.75rem;gap:1.5rem;
-  align-items:baseline;
-  transition:padding-left .25s ease;
-}
-
-.drop > summary::-webkit-details-marker{display:none}
-.drop > summary:hover{padding-left:.75rem}
-.drop > summary:hover .drop__title,
-.drop[open] .drop__title{color:var(--seal)}
-
-.drop__title{
-  font-family:var(--serif);font-size:1.125rem;line-height:1.3;
-  font-weight:500;letter-spacing:-.01em;transition:color .2s;
-}
-
-.drop__mark{
-  justify-self:end;font-family:var(--mono);font-size:1.125rem;
-  line-height:1;color:var(--seal);
-}
-
-.drop__mark::before{content:"+"}
-.drop[open] .drop__mark::before{content:"\2013"}
-
-.drop__body{padding:0 0 1.25rem;max-width:60ch}
-.drop__body p{margin:0;color:var(--ink-soft)}
-
-/* ---------- single-file router ---------- */
-.page{display:none}
-.page.is-active{display:block}
-.no-js .page{display:block}
-
-</style>
+<meta name="theme-color" content="#800020">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="site.js"></script>
 </head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 
-<body>
-
-<header class="masthead">
-  <div class="masthead__inner">
-    <a class="wordmark" href="#home">
-      <img src="pathLogo.png" alt="">
-      Path Consulting
-    </a>
-    <nav class="masthead__nav" aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#clients">For Clients</a>
-      <a href="#students">For Students</a>
-      <a class="navbtn" href="mailto:acarriero28@students.claremontmckenna.edu">Contact</a>
-    </nav>
-    <button type="button" class="navtoggle" id="navtoggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
-  </div>
-  <div class="mobile-nav" id="mobile-nav" hidden>
-    <nav aria-label="Mobile">
-      <ul class="mobile-nav__list">
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#clients">For Clients</a></li>
-        <li><a href="#students">For Students</a></li>
-        <li><a href="mailto:acarriero28@students.claremontmckenna.edu">Contact</a></li>
-      </ul>
-    </nav>
+<header class="site-header">
+  <div class="header-row">
+    <nav id="site-nav" aria-label="Main"><ul><li><a href="projects/index.html">Projects</a></li><li><a href="about/index.html">About Us</a></li><li><a href="clients/index.html">For Clients</a></li><li><a href="students/index.html">For Students</a></li></ul></nav>
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="46" height="46"><span>Path Consulting</span></a>
+    <div class="header-end"><a class="ig" href="https://www.instagram.com/pathcmc/" aria-label="Path on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a><a class="book" href="clients/index.html#consultation">Book a consultation</a></div>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-<!-- ============ HOME ============ -->
-<section class="page" id="home">
-
-  <div class="hero shell">
-    <img class="hero__logo" src="pathLogo.png" alt="Path Consulting">
-    <p class="hero__eyebrow">Claremont McKenna College</p>
-    <h1>Path Consulting</h1>
-    <p class="hero__sub">A student-run consulting group providing research and policy analysis to local governments, public agencies, and nonprofits. All of our work is volunteer and free of charge.</p>
-  </div>
-
-  <div class="section section--leaf">
-    <div class="shell">
-      <div class="feature">
-        <div>
-          <h3>For clients</h3>
-          <p>A team of students takes on one defined project for your organization and delivers a finished research product by the end of the semester. No cost, no contract, and about two hours of your staff's time.</p>
-          <a class="action" href="#clients">Work with Path</a>
-        </div>
-        <div>
-          <h3>For students</h3>
-          <p>We recruit at Claremont McKenna College at the start of every semester. Members work on one client engagement, interview practitioners and public officials, and present to the client.</p>
-          <a class="action" href="#students">Join Path</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">Projects</span>
-        <h2 class="section__title">A few things we have worked on</h2>
-      </div>
-
-      <div class="docket">
-        <div class="docket__cols" aria-hidden="true">
-          <span>Client</span>
-          <span>Subject</span>
-          <span></span>
-        </div>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Los Angeles County Development Authority</span>
-            <span class="record__subject">Continuum of Care and Coordinated Access System evaluation</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>LACDA asked us to evaluate the systems that move people from the street into housing across Los Angeles County, with attention to coordination with Public Housing Authorities.</p>
-            <p>We compared outcomes against Chicago, Maricopa County, Miami-Dade County, and Denver, and proposed a proactive engagement program plus centralized HMIS oversight.</p>
-            <p class="record__finding">Placement delays trace to coordination gaps between agencies rather than to capacity alone.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">San Gabriel Valley Council of Governments</span>
-            <span class="record__subject">Cost review of the Jump Start Bus Rapid Transit projects</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>SGVCOG needed updated costs for the dedicated bus lanes, signal priority upgrades, and shelters slated for delivery before the 2028 Olympics.</p>
-            <p>We rebuilt the estimate from the feasibility study, benchmarked it against comparable California BRT projects, broke costs out by segment, and adjusted for inflation.</p>
-            <p class="record__finding">Projected costs ran 26 to 31 percent above the original estimate, indicating a need to revisit bids and contingencies.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Claremont Mayor Sal Medina</span>
-            <span class="record__subject">Tiny homes as transitional housing</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>Homelessness in Claremont had roughly doubled since 2020 against limited shelter capacity. The Mayor asked whether a tiny homes village was realistic for the city.</p>
-            <p>We delivered a research report, a public-facing article, and a funding roadmap, drawing on interviews with unhoused residents, cost analysis, and programs in Tacoma and Santa Clara.</p>
-            <p class="record__finding">Comparable programs moved up to 40 percent of residents into permanent housing. Homekey and HHAP are the viable funding routes.</p>
-          </div>
-        </details>
-
-      </div>
-
-      <a class="morelink" href="#projects">See more projects &rarr;</a>
-    </div>
-  </div>
-
+<section class="hero">
+  <img src="assets/team-hero.jpg" width="2200" height="1466" alt="Four Path members in business dress on a campus staircase" fetchpriority="high">
+  <div class="hero-text"><h1>Path Consulting</h1><p>Free policy research for governments and nonprofits, by students at Claremont McKenna College</p>
+  <div class="actions"><a class="button light" href="clients/index.html#consultation">Book a consultation</a><a class="button outline" href="projects/index.html">See our projects</a></div></div>
 </section>
 
-<!-- ============ FOR CLIENTS ============ -->
-<section class="page" id="clients">
-
-  <div class="hero shell">
-    <p class="hero__eyebrow">For Clients</p>
-    <h1>Research capacity, at no cost to you.</h1>
-    <p class="hero__sub">Path Consulting is a student research team at Claremont McKenna College. Each semester we take on one defined project for a city, an agency, or a nonprofit and deliver a finished product.</p>
-  </div>
-
-  <div class="banner">
-    <div class="shell">
-      <span class="label">Fall 2026</span>
-      <h2>We are scoping engagements now</h2>
-      <div class="banner__grid">
-        <dl class="banner__facts">
-          <div><dt>Cost</dt><dd>None. No contract and no procurement process.</dd></div>
-          <div><dt>Timeline</dt><dd>Scoped before the semester, delivered before it ends.</dd></div>
-          <div><dt>Your time</dt><dd>About two hours total, plus any check-ins you want.</dd></div>
-          <div><dt>Contact</dt><dd><a href="mailto:acarriero28@students.claremontmckenna.edu">acarriero28@students.claremontmckenna.edu</a></dd></div>
-        </dl>
-        <a class="banner__cta" href="mailto:acarriero28@students.claremontmckenna.edu">Start a project</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">About Path</span>
-        <h2 class="section__title">Who we are</h2>
-      </div>
-      <div class="split">
-        <div class="prose">
-          <p>Path is a student-run consulting group at Claremont McKenna College. We work with city governments, regional agencies, school districts, elected officials, and nonprofits, mostly in Los Angeles County and the San Gabriel Valley.</p>
-        </div>
-        <div>
-          <span class="label" style="display:block;margin-bottom:.75rem">What we deliver</span>
-          <ul class="terms">
-            <li>Research reports and policy memos</li>
-            <li>Comparative studies across jurisdictions</li>
-            <li>Program and cost evaluations</li>
-            <li>Tracking spreadsheets and databases</li>
-            <li>Council, board, and public-facing materials</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="section section--leaf">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">Why Path</span>
-        <h2 class="section__title">What a partnership involves</h2>
-      </div>
-
-      <div class="drops">
-        <details class="drop">
-          <summary><span class="drop__title">What kind of work you can hand us</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Research that keeps sliding down the list. A comparison of how peer jurisdictions handled a problem, a cost estimate nobody has checked, background ahead of a council decision, or an evaluation of a program against what it was meant to do.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">What it costs</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Nothing. Our work is volunteer. There is no contract to negotiate, no invoice, and nothing to route through procurement.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">How much of your staff's time</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>An hour at the start to scope the question and an hour at the end to walk through the findings. Anything beyond that is up to you.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">How long it takes</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>One semester. We scope before the term begins and deliver before it ends.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">What you get at the end</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>A written product your staff can hand to a council or a board, with the underlying research documented so it can be verified. A presentation if you want one.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">What we will not take on</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Legal or engineering work, anything requiring a licensed professional, and questions where a student team would be out of its depth. We will tell you if that is the case.</p></div>
-        </details>
-      </div>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">Process</span>
-        <h2 class="section__title">How an engagement runs</h2>
-      </div>
-
-      <div class="feature">
-        <h3>Scoping</h3>
-        <p>We meet before the semester begins, define the question, and agree on the deliverable.</p>
-      </div>
-
-      <div class="feature">
-        <h3>The semester</h3>
-        <p>A team works through research, interviews, and analysis on an agreed check-in schedule.</p>
-      </div>
-
-      <div class="feature">
-        <h3>Delivery</h3>
-        <p>You receive the finished product before the term ends, with a presentation if you want one.</p>
-      </div>
-
-      <a class="morelink" href="#projects">See more projects &rarr;</a>
-    </div>
-  </div>
-
+<section class="section wrap center areas-intro">
+  <h2>What we do</h2>
+  <p class="intro">Path provides research and consulting in <a href="clients/index.html#deliver">eight service areas</a> for governments, public agencies, and nonprofits. Each semester, teams of four to six Claremont McKenna College students take on a defined question, work through it with the client, and deliver a finished product before the term ends. All of our work is free of charge.</p>
 </section>
 
-<!-- ============ FOR STUDENTS ============ -->
-<section class="page" id="students">
-
-  <div class="hero shell">
-    <p class="hero__eyebrow">For Students</p>
-    <h1>Consulting and government work with impact.</h1>
-    <p class="hero__sub">Path Consulting is a student-run consulting group at Claremont McKenna College. We recruit new members at the start of every semester.</p>
-  </div>
-
-  <div class="banner">
-    <div class="shell">
-      <span class="label">Recruiting</span>
-      <h2>Fall 2026 applications are open</h2>
-      <div class="banner__grid">
-        <dl class="banner__facts">
-          <div><dt>Deadline</dt><dd>September 18 at 11:59 PM</dd></div>
-          <div><dt>Eligibility</dt><dd>Claremont McKenna College. First-years and sophomores encouraged.</dd></div>
-          <div><dt>Questions</dt><dd><a href="mailto:acarriero28@students.claremontmckenna.edu">acarriero28@students.claremontmckenna.edu</a></dd></div>
-          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/pathcmc/">@pathcmc</a></dd></div>
-        </dl>
-        <a class="banner__cta" href="https://forms.gle/iRoST7eKXph4Twij6">Apply here</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">About Path</span>
-        <h2 class="section__title">What Path is</h2>
-      </div>
-      <div class="prose">
-        <p>Path partners with city governments, regional agencies, school districts, elected officials, and nonprofits. Teams of four to six students take on one client for the semester, meet weekly, and deliver a finished product before the term ends.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="section section--leaf">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">Why join</span>
-        <h2 class="section__title">What joining involves</h2>
-      </div>
-
-      <div class="drops">
-        <details class="drop">
-          <summary><span class="drop__title">Who we work with</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>City governments, regional agencies, school districts, elected officials, and nonprofits. Deliverables go to councils and boards. Past memos have reached a member of Congress and been carried into conversations with Metro.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">Who you talk to</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Members interview mayors, agency directors, nonprofit executives, and county staff. You will be on those calls.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">What you learn</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Comparative policy research, cost modeling, program evaluation, and writing for someone who has to make a decision.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">How teams are structured</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Four to six students per client. First-semester members write sections of the final deliverable and present to clients.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">Moving into leadership</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Team leads come from returning members. Leadership positions open each spring and carry the client relationship and the work plan.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">Who can apply</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Undergraduates at Claremont McKenna College, from any major. No prior experience required.</p></div>
-        </details>
-      </div>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">The work</span>
-        <h2 class="section__title">What a semester looks like</h2>
-        <p class="section__intro">Every team runs the same arc, scoped with the client before the term begins and delivered before it ends.</p>
-      </div>
-      <div class="drops">
-        <details class="drop">
-          <summary><span class="drop__title">Scoping</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>The team meets the client, defines the question, and agrees on the deliverable.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">Research</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Interviews, public records, comparative jurisdictions, budget and program data.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">Analysis</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>Cost review, program evaluation, or benchmarking against peer agencies.</p></div>
-        </details>
-
-        <details class="drop">
-          <summary><span class="drop__title">Delivery</span><span class="drop__mark" aria-hidden="true"></span></summary>
-          <div class="drop__body"><p>A written product for a council or board, usually with a presentation.</p></div>
-        </details>
-      </div>
-    </div>
-  </div>
-
-  <div class="section section--leaf">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">Membership</span>
-        <h2 class="section__title">Becoming a Path member</h2>
-      </div>
-
-      <div class="feature">
-        <h3>Training</h3>
-        <p>Research methods, interview practice, and our writing standards, before your first client meeting.</p>
-      </div>
-
-      <div class="feature">
-        <h3>Leadership</h3>
-        <p>After a semester you can apply to lead a team, owning the client relationship and the work plan.</p>
-      </div>
-
-      <div class="feature">
-        <h3>The community</h3>
-        <p>Members meet through events and retreats throughout the year, and stay connected well past graduation.</p>
-      </div>
-
-      <a class="morelink" href="#projects">See more projects &rarr;</a>
-    </div>
-  </div>
-
+<section class="areas" aria-label="About our work">
+  <ul class="wrap">
+    <li><h3>Services</h3><p>Public agencies and nonprofits often have questions their staff don’t have time to research. We compare policies across cities and states, evaluate programs, check cost estimates, build datasets, and interview residents and practitioners. You receive a report, memo, or dataset that your staff and board can put to use.</p><a href="clients/index.html#deliver">See our services</a></li>
+    <li><h3>Projects</h3><p>Since 2024, we have worked on housing, transit, elections, public safety, and economic development. Our teams have reviewed bus rapid transit costs in the San Gabriel Valley, compared elections in 21 California cities, and analyzed four rounds of business surveys for Glendora. Each entry covers the question, our work, and the result.</p><a href="projects/index.html">See our projects</a></li>
+    <li><h3>Clients</h3><p>We have worked with 17 clients, including cities, regional agencies, a school district, elected officials, and nonprofits. Before the semester begins, we meet with you to define the question and agree on a scope, a schedule, and a final product. A student team then takes on your project at no cost to you.</p><a href="clients/index.html">Work with us</a></li>
+    <li><h3>Students</h3><p>Our members are Claremont McKenna College undergraduates, and any major can apply. New members train in research methods, interviewing, and professional writing before their first client meeting. They then join a project team, meet weekly, and present their findings to the client. Returning members can apply to lead a team.</p><a href="students/index.html">Join Path</a></li>
+  </ul>
 </section>
 
-<!-- ============ PROJECTS ============ -->
-<section class="page" id="projects">
-
-  <div class="pagehead shell">
-    <span class="label">Projects</span>
-    <h1>Completed work</h1>
-    <p>Engagements with city governments, regional agencies, school districts, elected officials, and nonprofits.</p>
-  </div>
-
-  <div class="section section--tight">
-    <div class="shell">
-      <div class="docket">
-        <div class="docket__cols" aria-hidden="true">
-          <span>Client</span>
-          <span>Subject</span>
-          <span></span>
-        </div>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Los Angeles County Development Authority</span>
-            <span class="record__subject">Continuum of Care and Coordinated Access System evaluation</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>LACDA asked us to evaluate the systems that move people from the street into housing across Los Angeles County, with attention to coordination with Public Housing Authorities.</p>
-            <p>We compared outcomes against Chicago, Maricopa County, Miami-Dade County, and Denver, and proposed a proactive engagement program plus centralized HMIS oversight.</p>
-            <p class="record__finding">Placement delays trace to coordination gaps between agencies rather than to capacity alone.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">San Gabriel Valley Council of Governments</span>
-            <span class="record__subject">Cost review of the Jump Start Bus Rapid Transit projects</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>SGVCOG needed updated costs for the dedicated bus lanes, signal priority upgrades, and shelters slated for delivery before the 2028 Olympics.</p>
-            <p>We rebuilt the estimate from the feasibility study, benchmarked it against comparable California BRT projects, broke costs out by segment, and adjusted for inflation.</p>
-            <p class="record__finding">Projected costs ran 26 to 31 percent above the original estimate, indicating a need to revisit bids and contingencies.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Claremont Mayor Sal Medina</span>
-            <span class="record__subject">Tiny homes as transitional housing</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>Homelessness in Claremont had roughly doubled since 2020 against limited shelter capacity. The Mayor asked whether a tiny homes village was realistic for the city.</p>
-            <p>We delivered a research report, a public-facing article, and a funding roadmap, drawing on interviews with unhoused residents, cost analysis, and programs in Tacoma and Santa Clara.</p>
-            <p class="record__finding">Comparable programs moved up to 40 percent of residents into permanent housing. Homekey and HHAP are the viable funding routes.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Claremont Mayor Pro Tem Corey Calaycay</span>
-            <span class="record__subject">Uncontested elections after district voting reform</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>Claremont wanted to know whether the shift from at-large to district-based voting, adopted to comply with the California Voting Rights Act, was reducing the number of contested races.</p>
-            <p>We built a comparative dataset of 21 small California cities and tracked outcomes before and after each transition, then delivered options on candidate recruitment and filing.</p>
-            <p class="record__finding">Contested races fell more than 20 percent. Appointments to vacant seats more than doubled.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Claremont Unified School District</span>
-            <span class="record__subject">Why a special election cost twice its estimate</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>The district's 2023 special election cost nearly double its estimate. Board President Kathryn Dunn asked why, and whether any of it could be recovered.</p>
-            <p>We examined California election law, county reimbursement mechanisms, and comparable districts. Our memo set out legislative options and was shared with Representative Judy Chu's office.</p>
-            <p class="record__finding">Cost underestimation is structural, not local. Small districts face the highest barriers to recovering funds.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Touchstone Mental Health</span>
-            <span class="record__subject">Zoning and community barriers to supportive housing</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>Local opposition had stalled Touchstone's Lincoln on the Creek project in Edina, Minnesota. They asked how stigma and zoning restrictions block supportive housing statewide.</p>
-            <p>We delivered a comparative analysis of legislation similar to Minnesota's SF-1370 alongside outreach materials, a virtual facilities tour proposal, and an interview series with residents.</p>
-            <p class="record__finding">A legislative comparison and a public engagement package built for use in front of a planning commission.</p>
-          </div>
-        </details>
-
-        <details class="record">
-          <summary>
-            <span class="record__client">Claremont Homeless Advocacy Program</span>
-            <span class="record__subject">Structuring a relaunched street outreach program</span>
-            <span class="record__mark" aria-hidden="true"></span>
-          </summary>
-          <div class="record__body">
-            <p>CHAP closed in 2020. Its board asked how to bring it back and what the new organization should do.</p>
-            <p>We interviewed leadership at three California homelessness organizations and delivered a board memo on referral partnerships, volunteer dispatch, target populations, and nonprofit status.</p>
-            <p class="record__finding">Volunteer street outreach fills a gap other regional providers do not cover. Referrals should come through professional case managers.</p>
-          </div>
-        </details>
-
-      </div>
-
-      <div class="pending">
-        <span class="label">Currently underway</span>
-        <p>Fall 2026 engagements are being scoped now and will be listed here once confirmed.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="section section--leaf">
-    <div class="shell">
-      <div class="section__head">
-        <span class="label">Other projects</span>
-        <h2 class="section__title">Other clients we have worked with</h2>
-      </div>
-      <ul class="terms">
-        <li>San Francisco Chamber of Commerce</li>
-        <li>Call Marin Home</li>
-        <li>Los Angeles Chamber of Commerce</li>
-        <li>The Healthy Earth Organization</li>
-        <li>Rails to Trails</li>
-        <li>Claremont Tiny Homes</li>
-        <li>E-Tainable</li>
-        <li>Los Angeles Regional Consortium</li>
-        <li>Animal Resource Center of the Inland Empire</li>
-        <li>SGV Greenway Network Project</li>
-      </ul>
-    </div>
-  </div>
-
+<section class="section wrap center">
+  <h2>Our clients</h2>
+  <p class="intro">We have worked with cities, regional agencies, school districts, chambers of commerce, and nonprofits in California and beyond.</p>
+  <ul class="client-grid">
+    <li><a href="projects/index.html#case-housing">Los Angeles County Development Authority</a></li>
+    <li><a href="projects/index.html#case-transit">San Gabriel Valley Council of Governments</a></li>
+    <li><a href="projects/index.html#case-long-beach">City of Long Beach</a></li>
+    <li><a href="projects/index.html#case-ontario">City of Ontario</a></li>
+    <li><a href="projects/index.html#case-glendora">City of Glendora</a></li>
+    <li><a href="projects/index.html#case-costs">Claremont Unified School District</a></li>
+    <li><a href="projects/index.html#case-tiny-homes">Claremont Mayor Sal Medina</a></li>
+    <li><a href="projects/index.html#case-elections">Claremont Mayor Pro Tem Corey Calaycay</a></li>
+    <li><a href="projects/index.html#case-volk">State Representative Kevin Volk of Arizona</a></li>
+    <li><a href="projects/index.html#case-chamber">Los Angeles Area Chamber of Commerce</a></li>
+    <li><a href="projects/index.html#case-rtc"><span><span class="nowrap">Rails-to-Trails</span> Conservancy</span></a></li>
+    <li><a href="projects/index.html#case-housing-oc">People for Housing OC</a></li>
+    <li><a href="projects/index.html#case-theo">The Healthy Earth Organization</a></li>
+    <li><a href="projects/index.html#case-arc">Animal Resource Center of the Inland Empire</a></li>
+    <li><a href="projects/index.html#case-supportive">Touchstone Mental Health</a></li>
+    <li><a href="projects/index.html#case-outreach">Claremont Homeless Advocacy Program</a></li>
+    <li><a href="projects/index.html#case-etainable">Etainable</a></li>
+  </ul>
 </section>
 
-<!-- ============ CONTACT (shown on every page) ============ -->
-<section class="contact" id="contact">
-  <div class="shell">
-    <span class="label">Contact</span>
-    <h2 class="contact__title">Get in touch about a project or about joining.</h2>
-    <dl class="contact__grid">
-      <div>
-        <dt class="label">Email</dt>
-        <dd><a href="mailto:acarriero28@students.claremontmckenna.edu">acarriero28@students.claremontmckenna.edu</a></dd>
-      </div>
-      <div>
-        <dt class="label">Mailing address</dt>
-        <dd>888 Columbia Avenue<br>Claremont, California 91711</dd>
-      </div>
-    </dl>
-    <a class="contact__cta" href="mailto:acarriero28@students.claremontmckenna.edu">Send us an email</a>
+<!-- CLIENT FEEDBACK: to add another client, copy the <figure>...</figure> block. -->
+<section class="section tint feedback">
+  <div class="wrap center">
+    <h2>What our clients say</h2>
+    <figure>
+      <blockquote><p>“The team went above and beyond with research and details our hired behavioral health consults had not shared or discussed.”</p></blockquote>
+      <figcaption><strong>Falon Tabares</strong>Founder and CEO, <a href="projects/index.html#case-theo">The Healthy Earth Organization</a><span>Path client in Fall 2025 and Fall 2026</span></figcaption>
+    </figure>
+    <div class="ratings"><p>Falon’s ratings of our work, out of 5</p>
+    <dl><div><dt>Overall satisfaction</dt><dd>5</dd></div><div><dt>Quality of insights</dt><dd>5</dd></div><div><dt>Communication and professionalism</dt><dd>5</dd></div><div><dt>Likely to recommend us</dt><dd>5</dd></div></dl></div>
   </div>
 </section>
+
+<section class="slider" aria-label="Findings from our projects">
+  <button type="button" class="prev" aria-label="Previous finding"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+  <div class="slider-body"><h2>What our projects have found</h2><ul tabindex="0" aria-label="Project findings">
+    <li><p>Projected costs ran 26 to 31 percent above the original estimate, indicating a need to revisit bids and contingencies.</p><a href="projects/index.html#case-transit">San Gabriel Valley Council of Governments</a></li>
+    <li><p>After the change, the share of contested seats fell from 90 to 68 percent, and the share filled by appointment rose from 10 to 23 percent.</p><a href="projects/index.html#case-elections">Claremont Mayor Pro Tem Corey Calaycay</a></li>
+    <li><p>In Santa Clara County, 43 percent of people leaving tiny home programs moved into permanent housing. Homekey and HHAP are the viable funding routes.</p><a href="projects/index.html#case-tiny-homes">Claremont Mayor Sal Medina</a></li>
+    <li><p>Cost underestimation is structural, not local. Small districts face the highest barriers to recovering funds.</p><a href="projects/index.html#case-costs">Claremont Unified School District</a></li>
+    <li><p>Placement delays trace to coordination gaps between agencies, not to capacity alone.</p><a href="projects/index.html#case-housing">Los Angeles County Development Authority</a></li></ul><p class="count" aria-live="polite"></p></div>
+  <button type="button" class="next" aria-label="Next finding"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</section>
+
+<section class="section center tiles-sec">
+  <div class="wrap"><h2>Our projects</h2><p class="intro">Read what each client asked, what we did, and what came of it.</p></div>
+  <ul class="tiles"><li><a href="projects/index.html#housing"><img src="assets/presentation-ontario.jpg" width="1300" height="820" alt="" loading="lazy"><span>Housing and homelessness</span></a></li><li><a href="projects/index.html#elections"><img src="assets/presentation-team.jpg" width="1100" height="820" alt="" loading="lazy"><span>Elections and local government</span></a></li><li><a href="projects/index.html#transport"><img src="assets/team-meeting.jpg" width="1600" height="1066" alt="" loading="lazy"><span>Transportation</span></a></li><li><a href="projects/index.html#community"><img src="assets/presentation-glendora.jpg" width="1600" height="695" alt="" loading="lazy"><span>Business and community</span></a></li></ul>
+</section>
+
+<section class="section wrap center">
+  <h2>Student leadership</h2>
+  <ul class="team strip"><li><img src="assets/asher.jpg" width="560" height="700" loading="lazy" alt="Portrait of Asher Carriero"><h3>Asher Carriero</h3><p>President</p></li><li><img src="assets/shay.jpg" width="560" height="700" loading="lazy" alt="Portrait of Shay Doshi"><h3>Shay Doshi</h3><p>Vice President</p></li><li><img src="assets/mallory.jpg" width="560" height="700" loading="lazy" alt="Portrait of Mallory Venezia"><h3>Mallory Venezia</h3><p>Vice President</p></li><li><img src="assets/sophia.jpg" width="560" height="700" loading="lazy" alt="Portrait of Sophia Zheng"><h3>Sophia Zheng</h3><p>Director of Finance</p></li><li><img src="assets/dev.jpg" width="560" height="700" loading="lazy" alt="Portrait of Dev Arora"><h3>Dev Arora</h3><p>Director of Strategic Operations</p></li><li><img src="assets/crystal.jpg" width="560" height="700" loading="lazy" alt="Portrait of Crystal Qin"><h3>Crystal Qin</h3><p>Director of Events</p></li><li><img src="assets/arthur.jpg" width="560" height="700" loading="lazy" alt="Portrait of Arthur Lopes Constant"><h3>Arthur Lopes Constant</h3><p>Head of Internal Affairs</p></li></ul>
+  <p class="after"><a class="link" href="about/index.html">More about our team</a></p>
+</section>
+
+<section class="section tint" id="contact"><div class="wrap center"><h2>Contact us</h2><p class="intro">Tell us about your organization and what you would like to know. It does not need to be a fully formed question.</p><form class="consult" data-email="acarriero28@students.claremontmckenna.edu">
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Organization<input name="org" autocomplete="organization" required></label>
+    <label class="full">What would you like help with?<textarea name="question" rows="4" required></textarea></label>
+    <label class="full">When do you need it? <span>(optional)</span><input name="timing"></label>
+    <div class="full"><button class="button" type="submit">Write the email</button>
+    <p class="note" role="status">This opens a draft in your email app for you to review and send.</p></div>
+  </form></div></section>
 
 </main>
 
-<footer class="colophon">
-  <div class="shell colophon__inner">
-    <a class="colophon__mark" href="#home"><img src="pathLogo.png" alt="">Path Consulting</a>
-    <span class="colophon__links">
-      <a href="#clients">For Clients</a>
-      <a href="#students">For Students</a>
-      <a href="#projects">Projects</a>
-    </span>
-    <span>&copy; <span id="year">2026</span></span>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><h2>Pages</h2><ul><li><a href="index.html">Home</a></li><li><a href="projects/index.html">Projects</a></li><li><a href="about/index.html">About Us</a></li><li><a href="clients/index.html">For Clients</a></li><li><a href="students/index.html">For Students</a></li></ul></div>
+    <div><h2>About</h2><p class="footer-name">Path Consulting</p><p>Claremont McKenna College</p><p>888 Columbia Avenue<br>Claremont, California 91711</p></div>
+    <div><h2>Connect</h2><ul><li><a href="mailto:acarriero28@students.claremontmckenna.edu">Email Path</a></li><li><a href="https://www.instagram.com/pathcmc/">Instagram: @pathcmc</a></li><li><a href="about/index.html#support">Support Path</a></li></ul></div>
   </div>
+  <div class="wrap footer-end">© 2026 Path Consulting</div>
 </footer>
-
-<script>
-(function () {
-  var PAGES = ['home', 'clients', 'students', 'projects'];
-
-  function show(id) {
-    if (PAGES.indexOf(id) === -1) id = 'home';
-
-    PAGES.forEach(function (p) {
-      var el = document.getElementById(p);
-      if (el) el.classList.toggle('is-active', p === id);
-    });
-
-    document.querySelectorAll('.masthead__nav a').forEach(function (a) {
-      var href = a.getAttribute('href') || '';
-      if (href.charAt(0) !== '#') return;
-      if (href.slice(1) === id) a.setAttribute('aria-current', 'page');
-      else a.removeAttribute('aria-current');
-    });
-
-    document.title = ({
-      home: 'Path Consulting — Claremont McKenna College',
-      clients: 'For Clients — Path Consulting',
-      students: 'For Students — Path Consulting',
-      projects: 'Projects — Path Consulting'
-    })[id];
-  }
-
-  function route() {
-    var id = (location.hash || '#home').slice(1);
-    if (id === 'contact') return;          // let the contact anchor scroll normally
-    show(id);
-    window.scrollTo(0, 0);
-  }
-
-  window.addEventListener('hashchange', route);
-  route();
-
-  var y = document.getElementById('year');
-  if (y) y.textContent = new Date().getFullYear();
-
-  var navToggle = document.getElementById('navtoggle');
-  var mobileNav = document.getElementById('mobile-nav');
-
-  if (navToggle && mobileNav) {
-    var mobileLinks = Array.prototype.slice.call(mobileNav.querySelectorAll('a'));
-
-    var onMenuKeydown = function (e) {
-      if (e.key === 'Escape') {
-        closeMenu(true);
-        return;
-      }
-      if (e.key !== 'Tab') return;
-      var focusables = [navToggle].concat(mobileLinks);
-      var first = focusables[0];
-      var last = focusables[focusables.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        first.focus();
-      }
-    };
-
-    function openMenu() {
-      mobileNav.hidden = false;
-      navToggle.setAttribute('aria-expanded', 'true');
-      navToggle.textContent = 'Close';
-      document.addEventListener('keydown', onMenuKeydown);
-      if (mobileLinks.length) mobileLinks[0].focus();
-    }
-
-    function closeMenu(returnFocus) {
-      mobileNav.hidden = true;
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.textContent = 'Menu';
-      document.removeEventListener('keydown', onMenuKeydown);
-      if (returnFocus) navToggle.focus();
-    }
-
-    navToggle.addEventListener('click', function () {
-      if (mobileNav.hidden) openMenu();
-      else closeMenu(false);
-    });
-
-    mobileLinks.forEach(function (a) {
-      a.addEventListener('click', function () { closeMenu(false); });
-    });
-
-    window.addEventListener('hashchange', function () { closeMenu(false); });
-  }
-
-  ['.docket', '.drops'].forEach(function (sel) {
-    document.querySelectorAll(sel).forEach(function (group) {
-      var items = group.querySelectorAll('details');
-      items.forEach(function (item) {
-        item.addEventListener('toggle', function () {
-          if (!item.open) return;
-          items.forEach(function (other) { if (other !== item) other.open = false; });
-        });
-      });
-    });
-  });
-})();
-</script>
-
 </body>
 </html>
